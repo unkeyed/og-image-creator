@@ -1,0 +1,24 @@
+.webgl-scroll-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  /* Use padding to simulate centering when content is smaller */
+  display: grid;
+  place-items: center;
+}
+
+.webgl-canvas-wrapper {
+  position: relative;
+  flex-shrink: 0;
+  /* This ensures the wrapper doesn't collapse */
+  min-width: max-content;
+  min-height: max-content;
+}
+
+.webgl-canvas-wrapper canvas {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  outline: none;
+}
